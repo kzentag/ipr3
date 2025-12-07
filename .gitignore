@@ -1,0 +1,21 @@
+# Dependencies
+/vendor/
+
+# PHP
+*.log
+*.cache
+*.tmp
+*.temp
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Composer
+composer.lock
